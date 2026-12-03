@@ -20,3 +20,20 @@ Zusätzlich habe ich mir die Projektideen der anderen Gruppenmitglieder angehör
 
 Im ersten Coaching wurde noch keine endgültige Projektentscheidung getroffen. Nach weiterer Überlegung habe ich mich schließlich für die 2D-Zuschnittsoptimierung entschieden, da ich dieses Thema besonders interessant finde.
 
+## Coaching 2: 03.12.2026
+
+### 1. Planung
+
+Zwischen Coaching 1 und Coaching 2 habe ich mir weiterhin Gedanken darüber gemacht, wie ich mein Projekt umsetzen möchte. Dabei wollte ich herausfinden, ob meine Projektidee der 2D-Zuschnittsoptimierung für die Aufgabenstellung geeignet ist.
+
+### 2. Herausforderungen
+
+lsdknfa
+
+### 3. Lösungsansätze
+
+lsdfls
+
+### 4. Ergebnisse
+
+Ich habe meine Idee der Gruppe und dem Professor vorgestellt und er hat es genehmigt. Das ist jetzt der Startpunkt meines Projekts. 
