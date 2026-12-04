@@ -28,12 +28,12 @@ Zwischen Coaching 1 und Coaching 2 habe ich mir weiterhin Gedanken darüber gema
 
 ### 2. Herausforderungen
 
-lsdknfa
+Eine Herausforderung war für mich, einzuschätzen, ob sich meine Projektidee mit den Anforderungen des Projekts vereinbaren lässt. Deshalb habe ich mir genauer angesehen, welche Datentypen für die Umsetzung benötigt werden könnten.
 
 ### 3. Lösungsansätze
 
-lsdfls
+Ich habe die möglichen Datentypen durchgesehen und überlegt, wie sie bei der 2D-Zuschnittsoptimierung eingesetzt werden könnten. Dabei ist mir aufgefallen, dass die benötigten Datentypen gut zu den Themen passen, die wir in den letzten Wochen im Unterricht gelernt haben.
 
 ### 4. Ergebnisse
 
-Ich habe meine Idee der Gruppe und dem Professor vorgestellt und er hat es genehmigt. Das ist jetzt der Startpunkt meines Projekts. 
+Nachdem ich festgestellt habe, dass meine Projektidee gut zur Aufgabenstellung und zu den bisher gelernten Inhalten passt, habe ich mich endgültig für die 2D-Zuschnittsoptimierung entschieden. Im heutigen Coaching habe ich meine Idee der Gruppe vorgestellt. Der Professor hat das Thema genehmigt, sodass ich nun mit der weiteren Planung und Umsetzung beginnen kann.
