@@ -37,3 +37,22 @@ Ich habe die möglichen Datentypen durchgesehen und überlegt, wie sie bei der 2
 ### 4. Ergebnisse
 
 Nachdem ich festgestellt habe, dass meine Projektidee gut zur Aufgabenstellung und zu den bisher gelernten Inhalten passt, habe ich mich endgültig für die 2D-Zuschnittsoptimierung entschieden. Im heutigen Coaching habe ich meine Idee der Gruppe vorgestellt. Der Professor hat das Thema genehmigt, sodass ich nun mit der weiteren Planung und Umsetzung beginnen kann.
+
+## Coaching 1: 10.12.2026
+
+### 1. Planung
+
+
+
+### 2. Herausforderungen
+
+
+
+### 3. Lösungsansätze
+
+
+
+
+### 4. Ergebnisse
+
+
