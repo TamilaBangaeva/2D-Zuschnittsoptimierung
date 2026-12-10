@@ -41,7 +41,7 @@ Nachdem ich festgestellt habe, dass meine Projektidee gut zur Aufgabenstellung u
 ## Coaching 1: 10.12.2026
 
 ### 1. Planung
-
+- Platten drehen kann man.
 
 
 ### 2. Herausforderungen
