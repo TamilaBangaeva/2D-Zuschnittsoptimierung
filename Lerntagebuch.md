@@ -32,7 +32,7 @@ Eine Herausforderung war für mich, einzuschätzen, ob sich meine Projektidee mi
 
 ### 3. Lösungsansätze
 
-Ich habe die möglichen Datentypen durchgesehen und überlegt, wie sie bei der 2D-Zuschnittsoptimierung eingesetzt werden könnten. Dabei ist mir aufgefallen, dass die benötigten Datentypen gut zu den Themen passen, die wir in den letzten Wochen im Unterricht gelernt haben.
+Ich habe die möglichen Datentypen durchgesehen und überlegt, wie sie bei der 2D-Zuschnittsoptimierung eingesetzt werden könnten. Dabei ist mir aufgefallen, dass die benötigten Datentypen gut zu den Themen passen, die wir in den letzten Wochen im Unterricht gelernt haben. Hierzu gehören Themen wie arrays, structs, Matrizen und weiteres. 
 
 ### 4. Ergebnisse
 
