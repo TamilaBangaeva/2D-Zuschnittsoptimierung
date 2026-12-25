@@ -41,33 +41,45 @@ Nachdem ich festgestellt habe, dass meine Projektidee gut zur Aufgabenstellung u
 ## Coaching 3: 10.12.2026
 
 ### 1. Planung
-- Platten drehen kann man.
-
+Zwischen Coaching 2 und Coaching 3 habe ich auf GitHub mehrere kleinere Ziele erstellt, die ich im Laufe der Woche erreichen möchte. Außerdem habe ich mich auf die Spezifikation konzentriert und angefangen, genauer aufzuschreiben, wie mein Projekt später aussehen soll. 
 
 ### 2. Herausforderungen
-
-
+Ich war mir noch nicht sicher, ob ich auch die Drehung der Platten in mein Projekt einbauen soll und ob das bei der Umsetzung zu kompliziert werden könnte.
 
 ### 3. Lösungsansätze
-
-
-
+Im Coaching habe ich deshalb den Professor gefragt, ob es möglich wäre, die Drehung ebenfalls in mein Projekt aufzunehmen. Er meinte, dass das durchaus machbar ist. Deshalb habe ich beschlossen, diese Möglichkeit auch bei meinem Projekt zu berücksichtigen.
 
 ### 4. Ergebnisse
+Ich habe meine ersten Ziele auf GitHub festgelegt und mit der Spezifikation begonnen. Außerdem habe ich mich dazu entschieden, die Drehung der Platten als zusätzliche Möglichkeit in mein Projekt aufzunehmen.
 
 ## Coaching 4: 10.12.2026
 
 ### 1. Planung
+Zwischen Coaching 3 und Coaching 4 habe ich mich hauptsächlich auf meine Prüfung konzentriert und deshalb nicht so viel Zeit für mein Projekt gehabt. Im Coaching wollte ich mich wieder genauer mit meinem Projekt beschäftigen und eine bessere Vorstellung davon bekommen, wie es später aussehen soll.
 
+### 2. Herausforderungen
+Ich hatte noch keine genaue Vorstellung davon, wie ich mein Projekt aufbauen und umsetzen möchte. Auch die Spezifikation war noch nicht fertig und einige Punkte waren noch offen.
 
+### 3. Lösungsansätze
+Im Coaching habe ich mithilfe von KI eine Abbildung erstellt, die mein Projekt veranschaulichen soll. Darauf ist eine große Holzplatte zu sehen, aus der mehrere kleinere Werkstücke ausgeschnitten werden sollen. Außerdem habe ich festgelegt, welche Dinge ich in meinem Code fix verwenden möchte. Dazu gehören Structs, Arrays, 2D-Arrays beziehungsweise Matrizen und Variablen zum Speichern von Maßen und Berechnungsergebnissen.
+
+### 4. Ergebnisse
+Ich habe mich für eine Ausgangsplatte mit den Maßen 280 × 270 cm entschieden. Daraus sollen verschiedene Werkstücke, zum Beispiel für einen Tisch oder einen Schrank, möglichst platzsparend ausgeschnitten werden. Durch die Abbildung habe ich nun eine bessere Vorstellung davon, wie mein Projekt später aussehen soll.
+
+## Coaching 5: 18.12.2026
+
+### 1. Planung
+
+Bei diesem Coaching wollte ich mit der praktischen Umsetzung meines Projekts beginnen und die ersten Grundlagen in Visual Studio Code vorbereiten.
 
 ### 2. Herausforderungen
 
-
+Am Anfang war ich mir bei einigen Dingen noch unsicher, vor allem wie ich meinen Code richtig aufbauen soll und welche Dinge ich zuerst definieren muss.
 
 ### 3. Lösungsansätze
 
-
-
+Ich habe begonnen, in Visual Studio Code zu arbeiten und die ersten benötigten Variablen und Datentypen aufzuschreiben. Außerdem habe ich dem Professor einige Fragen zur Programmierung gestellt, um besser zu verstehen, wie ich dabei vorgehen soll.
 
 ### 4. Ergebnisse
+
+Ich habe mit den ersten Vorbereitungen für die Programmierung begonnen und einige Grundlagen meines Programms festgelegt. Dabei konnte ich auch offene Fragen zur Umsetzung mit dem Professor klären.
